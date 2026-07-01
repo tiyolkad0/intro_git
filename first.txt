@@ -3,3 +3,4 @@
 aadfasdasdfasdf
 ddddd
 git status
+git diff
