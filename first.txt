@@ -2,3 +2,4 @@
 変種
 aadfasdasdfasdf
 ddddd
+git status
